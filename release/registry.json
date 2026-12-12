@@ -1,0 +1,65 @@
+{
+  "name": "logix-ops-triage",
+  "versions": [
+    {
+      "version": 1,
+      "digest": "sha256:417e8368e80dc27a",
+      "bundle_path": "release/bundles/v1.yaml",
+      "model": "logix-mini",
+      "commit_message": "v1 baseline production",
+      "created_at": "2026-12-12T10:08:16+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:f1ef34e8c1c37433",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2 làm rõ luật priority/escalate sau phân tích baseline",
+      "created_at": "2026-12-12T10:08:43+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 3,
+      "digest": "sha256:b12961f06330dc67",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Tăng độ sáng tạo cho phần summary gửi khách",
+      "created_at": "2026-12-12T10:08:50+00:00",
+      "langfuse_version": null
+    }
+  ],
+  "labels": {
+    "production": 2
+  },
+  "label_history": [
+    {
+      "label": "production",
+      "from": null,
+      "to": 1,
+      "at": "2026-12-12T10:08:18+00:00",
+      "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T10:08:43+00:00",
+      "reason": "gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T10:08:51+00:00",
+      "reason": "override: Khẩn cấp theo yêu cầu Sales, đã ghi nhận rủi ro regression để rollback ngay sau quan sát."
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T10:08:51+00:00",
+      "reason": "rollback: Regression hotfix đã được xác nhận qua eval và trace/report; khôi phục bản v2 ổn định. (INC-2601)"
+    }
+  ]
+}

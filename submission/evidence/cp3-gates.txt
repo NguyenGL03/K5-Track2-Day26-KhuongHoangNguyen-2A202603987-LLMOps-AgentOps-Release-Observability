@@ -1,0 +1,9 @@
+CP3 — gate evidence
+
+INCONCLUSIVE:
+  candidate n=10, policy min_samples=15
+  report: submission/reports/cp3-inconclusive.json
+
+FAIL scratch:
+  score_drop=0.066667 > 0.02
+  report: submission/reports/cp3-scratch-gate.json

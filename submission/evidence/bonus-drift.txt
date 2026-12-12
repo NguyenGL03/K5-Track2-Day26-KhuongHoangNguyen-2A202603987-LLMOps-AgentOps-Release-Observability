@@ -1,0 +1,7 @@
+Bonus B2 — drift evidence
+
+dataset main: ds-7dd41ea0b8
+dataset peak: ds-96d8e7954f
+PSI: 1.4102 -> drift
+peak v2 score: 90.0%
+peak v2 category/priority/escalate: 85.0% / 90.0% / 95.0%

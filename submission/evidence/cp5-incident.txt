@@ -1,0 +1,18 @@
+CP5 — incident evidence
+
+v2 -> v3 pinned diff: params.temperature 0.2 -> 1.3
+v3 digest: sha256:b12961f06330dc67
+
+Gate:
+  json_valid_rate=0.90 < 0.95
+  score_drop=0.25 > 0.02
+
+Trace IDs:
+  T002: 1c12b7f30c7baf9dcdaca1ae2fbbd47c (invalid JSON)
+  T003: ae30e6137b8e1ffbffee1310ede88bc3 (priority regression)
+  T012: af792b307278f3ac315fc481255ddbdd (priority regression)
+
+Audit sequence:
+  rel-dfba12a87d BLOCKED
+  rel-c3210857a2 OVERRIDE-PROMOTED ticket INC-2601
+  rel-1b330c1163 ROLLED-BACK -> v2

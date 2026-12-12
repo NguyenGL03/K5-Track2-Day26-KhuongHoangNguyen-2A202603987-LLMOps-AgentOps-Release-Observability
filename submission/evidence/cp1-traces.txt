@@ -1,0 +1,12 @@
+CP1 — Python 3.11, Langfuse authenticated
+
+Example 1 trace: bf11b1be446686002ac64db88ec19d16
+  spans: call_llm, say_hello, agent_run [hello_agent]
+Example 2 trace: e69bb5bd744a037188138f102599cb36
+  name: hello-agent-request
+  tags: google-adk, cookbook
+  metadata: example=named-trace
+Example 3 trace: 41f63b8d06a5a273eefc598de7f35cbb
+  spans: agent_run [researcher], agent_run [writer]
+Example 4 trace: 1943ef7c14b657e859f67b2468cc6e8e
+  score: user-feedback=1, NUMERIC, The answer was helpful.
